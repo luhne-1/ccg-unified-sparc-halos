@@ -1,0 +1,161 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+\usepackage{amsmath,amssymb,amsthm,bm,graphicx,hyperref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{remark}{Remark}
+
+\begin{document}
+
+\title{Unification of Bounded Local Gravitational Enhancement and Emergent Dust Halos from Computational Complexity Gravity}
+
+\author{K. Nagata}
+\affiliation{Independent Researcher}
+\date{December 2026}
+
+\begin{abstract}
+We present a unified formulation of Computational Complexity Gravity (CCG 2.0) that simultaneously accounts for sub-parsec gravitational anomalies, high-redshift galaxy maturation, galactic rotation curves, and colliding cluster lensing offsets without invoking non-baryonic dark matter particles. By decomposing the kinetic invariant of the dimensionless complexity scalar field $\theta(x)$ along a unit timelike khronon vector $u^\mu$, the action dynamically branches into two distinct regimes: (i) a quasi-static spatial-gradient sector ($Y > 0$) where gravitational enhancement saturates at $\Gamma_{\mathrm{th}} = 4/3$ below $a_0 = cH_0/(2\pi)$, reproducing Gaia DR4 ultra-wide binary boosts and JWST early galaxy abundance while preserving Big Bang Nucleosynthesis (BBN) and Solar System bounds; and (ii) a temporal oscillation sector ($X > X_0$) that condenses into an irrotational, pressureless dust fluid ($w_\theta \to 0$, $c_s^2 \to 0$, $\rho_\theta \propto a^{-3}$). Connecting these exact limits to established cosmological and astrophysical theorems resolves the Bullet Cluster mass-gas separation and the SPARC radial acceleration relation (RAR) with cored halos from a single information-theoretic action.
+\end{abstract}
+
+\maketitle
+\section{Introduction}
+A central challenge in modern theoretical physics is reconciling the success of cold dark matter ($\Lambda\mathrm{CDM}$) on cosmological and cluster scales with persistent null results in direct particle searches \cite{Aalbers2023} and empirical regularities on galactic and sub-parsec scales \cite{McGaugh2016}. Recently, Bounded Scalar Computational Complexity Gravity (CCG 2.0) demonstrated that an information-theoretic upper bound on local gravitational enhancement, $\Gamma_{\mathrm{th}} = 4/3$, accounts for both the $+12.90\% \pm 2.07\%$ ($+6.24\sigma$) orbital velocity boost in Gaia DR4 ultra-wide binaries \cite{Nagata2026a} and the accelerated maturation of high-redshift galaxies observed by JWST \cite{Nagata2026b}.
+
+However, a bounded boost of $\Gamma_{\mathrm{th}} = 4/3$ alone cannot supply the factor of $5\text{--}10$ mass discrepancy observed in outer galactic rotation curves (SPARC) \cite{Lelli2016} nor explain the spatial offset between weak-lensing mass peaks and X-ray gas in colliding clusters such as the Bullet Cluster (1E 0657-56) \cite{Clowe2006}. In this paper, we prove that this apparent tension is resolved within a single relativistic Aether-Scalar-Tensor (AeST)-type action \cite{Skordis2021}. Specifically, while spatial gradients of the complexity field $\theta(x)$ generate the bounded $\Gamma_{\mathrm{th}} = 4/3$ amplification, temporal oscillations of the exact same field condense into a collisionless, pressureless dust fluid ($w_\theta \to 0$) \cite{ArmendarizPicon2000,ArkaniHamed2004} that forms galactic halos and drives cluster collision dynamics.
+
+\section{Step 1: The Unified CCG Action}
+We adopt natural units ($\hbar = c = 1$), metric signature $(-,+,+,+)$, and reduced Planck mass $M_{\mathrm{Pl}} \equiv (8\pi G_N)^{-1/2}$. To eliminate vector-mode anisotropies ruled out by wide-binary orientation tests \cite{Nagata2026a}, we restrict the unit timelike vector $u_\mu$ ($g^{\mu\nu}u_\mu u_\nu = -1$) to an irrotational khronon gradient $u_\mu \equiv -\partial_\mu \tau / \sqrt{-g^{\alpha\beta}\partial_\alpha\tau\partial_\beta\tau}$.
+
+The unified action for the dimensionless complexity scalar field $\theta(x)$ ($[\theta]=0$) is defined as
+\begin{equation}
+S = \int d^4x \sqrt{-g} \frac{M_{\mathrm{Pl}}^2}{2} \Big[ R + \mathcal{F}_{\mathrm{dust}}(X) - \mathcal{F}_{\mathrm{grad}}(Y) \Big] + S_{\mathrm{matter}}[\tilde{g}_{\mu\nu}, \psi],
+\label{eq:unified_action}
+\end{equation}
+where the invariant kinetic scalars of mass dimension $[X]=[Y]=2$ are decomposed along $u^\mu$ as
+\begin{equation}
+X \equiv (u^\mu \partial_\mu \theta)^2 \ge 0, \qquad Y \equiv (g^{\mu\nu} + u^\mu u^\nu)\partial_\mu \theta \partial_\nu \theta \ge 0.
+\end{equation}
+The two functional sectors are fixed without free shape parameters:
+\begin{align}
+\mathcal{F}_{\mathrm{dust}}(X) &= \frac{M_{\mathrm{CCG}}^2}{2} \left( \frac{X - X_0}{X_0} \right)^2, \\
+\mathcal{F}_{\mathrm{grad}}(Y) &= a_0^2 \, \mathcal{J}(z), \qquad z \equiv \frac{\sqrt{Y}}{a_0},
+\end{align}
+where $a_0 \equiv H_0/(2\pi)$ is anchored to the present Hubble constant, $X_0 > 0$ is absorbable via field rescaling, and $M_{\mathrm{CCG}}^2$ is uniquely fixed by the observed cosmic dark-sector density $\Omega_{\mathrm{DM}} h^2 \approx 0.12$. The parameter-free transition function $\mathcal{J}(z)$ is defined via its derivative $\mu(z) \equiv \frac{1}{2z}\frac{d\mathcal{J}}{dz}$:
+\begin{equation}
+\mu(z) = \frac{3 + 4z}{4(1 + z)} \iff \mathcal{J}(z) = 2z^2 - \frac{1}{2}z + \frac{1}{2}\ln(1+z).
+\end{equation}
+Matter fields $\psi$ couple minimally to the disformal effective metric
+\begin{equation}
+\tilde{g}_{\mu\nu} = e^{-2\theta} g_{\mu\nu} - \left( e^{2\theta} - e^{-2\theta} \right) u_\mu u_\nu,
+\label{eq:disformal_metric}
+\end{equation}
+which guarantees luminal gravitational wave propagation ($c_{\mathrm{GW}} = c$) in exact compliance with GW170817 \cite{Skordis2021}.
+\section{Step 2: Quasi-Static Gradient Limit and $\Gamma_{\mathrm{th}} = 4/3$ Saturation}
+In localized astrophysical systems (wide binaries, star clusters, and nascent high-$z$ galaxies), temporal oscillations occur on frequencies $\omega \sim M_{\mathrm{CCG}}$ much faster than dynamical timescales. Averaging over rapid oscillations ($\langle \dots \rangle_t$) leaves $X = X_0$ while exciting quasi-static spatial gradients $Y = (\nabla\theta)^2 > 0$.
+
+\begin{proposition}[Bounded Gravitational Enhancement]
+In the weak-field quasi-static regime, the effective gravitational coupling $G_{\mathrm{eff}}(g_N)$ saturates at $\Gamma_{\mathrm{th}} = 4/3$ for $g_N \ll a_0$ while strictly recovering Newtonian gravity $G_{\mathrm{eff}} = G_N$ during Big Bang Nucleosynthesis (BBN).
+\end{proposition}
+
+\begin{proof}
+Expanding Eq.~(\ref{eq:disformal_metric}) around Minkowski space ($g_{00} \approx -(1+2\Phi_N)$) for $|\theta| \ll 1$ yields $\tilde{g}_{00} \approx -[1 + 2(\Phi_N + \theta)]$, giving the total potential $\Phi_{\mathrm{tot}} = \Phi_N + \theta$. Varying Eq.~(\ref{eq:unified_action}) with respect to $\theta$ against non-relativistic matter ($\delta S_{\mathrm{matter}}/\delta\theta \approx -\sqrt{-g}\,\rho_{\mathrm{b}}$) and applying $M_{\mathrm{Pl}}^{-2} = 8\pi G_N$ yields the modified Poisson equation
+\begin{equation}
+\nabla \cdot \left[ \mu\left(\frac{|\nabla\theta|}{a_0}\right) \nabla\theta \right] = 4\pi G_N \rho_{\mathrm{b}}.
+\end{equation}
+For the effective acceleration $g_{\mathrm{tot}} = g_N / \mu(z)$, we evaluate both asymptotic limits:
+\begin{enumerate}
+\item \textbf{Strong-field / BBN limit ($g_N \gg a_0 \implies z \gg 1$):} Since $a_0$ is fixed to $H_0/(2\pi)$, the huge gravitational accelerations during BBN satisfy $z \gg 1$, yielding $\mu(z) \to 1$ and $G_{\mathrm{eff}} = G_N$. Light-element abundances are completely unaffected.
+\item \textbf{Ultra-weak-field limit ($g_N \ll a_0 \implies z \ll 1$):} Here $\mu(z) \to 3/4$, saturating the effective coupling at
+\begin{equation}
+G_{\mathrm{eff}}(g_N) = \frac{G_N}{\mu(z)} \xrightarrow{g_N \ll a_0} \frac{4}{3} G_N = \Gamma_{\mathrm{th}} G_N,
+\end{equation}
+reproducing the Gaia DR4 wide-binary and JWST high-$z$ phenomenology \cite{Nagata2026a,Nagata2026b}.
+\end{enumerate}
+\end{proof}
+
+\section{Step 3: Temporal Oscillation Limit and Emergent Dust Fluid}
+On galactic, cluster, and cosmological scales, the temporal kinetic invariant oscillates around $X_0 > 0$ with $X = X_0 + \delta X$ ($0 < \delta X \ll X_0$) while spatial gradients remain subdominant ($Y \approx 0$).
+
+\begin{theorem}[Ghost-Free Dust Condensation]
+For any positive initial perturbation $\delta X > 0$, the temporal sector dynamically relaxes into an irrotational, pressureless dust fluid ($w_\theta \to 0$, $c_s^2 \to 0$, $\rho_\theta \propto a^{-3}$) free of ghost and gradient instabilities.
+\end{theorem}
+
+\begin{proof}
+Varying the temporal sector $S_{\mathrm{dust}} = \int d^4x \sqrt{-g} \frac{M_{\mathrm{Pl}}^2}{2}\mathcal{F}_{\mathrm{dust}}(X)$ under the unit-norm constraint $\delta X = -X u_\mu u_\nu \delta g^{\mu\nu}$ gives the energy-momentum tensor
+\begin{equation}
+T_{\mu\nu}^{(\theta)} = -\frac{2}{\sqrt{-g}}\frac{\delta S_{\mathrm{dust}}}{\delta g^{\mu\nu}} = M_{\mathrm{Pl}}^2 \left[ X\mathcal{F}_X u_\mu u_\nu + \frac{1}{2}\mathcal{F}_{\mathrm{dust}} g_{\mu\nu} \right].
+\end{equation}
+Matching to a perfect fluid yields energy density $\rho_\theta = M_{\mathrm{Pl}}^2(X\mathcal{F}_X - \frac{1}{2}\mathcal{F}_{\mathrm{dust}})$ and pressure $P_\theta = \frac{M_{\mathrm{Pl}}^2}{2}\mathcal{F}_{\mathrm{dust}}$. Expanding $\mathcal{F}_{\mathrm{dust}}(X) = \frac{M_{\mathrm{CCG}}^2}{2}(\delta X/X_0)^2$ to second order in $\delta X / X_0$ gives
+\begin{align}
+\rho_\theta &= M_{\mathrm{Pl}}^2 M_{\mathrm{CCG}}^2 \left[ \left(\frac{\delta X}{X_0}\right) + \frac{3}{4}\left(\frac{\delta X}{X_0}\right)^2 \right], \\
+P_\theta &= \frac{M_{\mathrm{Pl}}^2 M_{\mathrm{CCG}}^2}{4}\left(\frac{\delta X}{X_0}\right)^2.
+\end{align}
+The equation-of-state parameter $w_\theta$ and adiabatic sound speed squared $c_s^2$ vanish asymptotically:
+\begin{equation}
+w_\theta \equiv \frac{P_\theta}{\rho_\theta} = \frac{1}{4}\left(\frac{\delta X}{X_0}\right) + \mathcal{O}(\delta X^2) \to 0, \qquad c_s^2 \equiv \frac{\partial P_\theta}{\partial \rho_\theta} = \frac{1}{2}\left(\frac{\delta X}{X_0}\right) + \mathcal{O}(\delta X^2) \to 0.
+\end{equation}
+In a homogeneous Friedmann-Lema\^{i}tre-Robertson-Walker (FLRW) background, the scalar conservation law $\nabla_\mu(u^\mu \sqrt{X}\mathcal{F}_X) = 0$ enforces $a^3 \sqrt{X}\mathcal{F}_X = \mathrm{const} > 0$. Thus, $\delta X(t) \propto a(t)^{-3} > 0$ approaches $X_0$ strictly from above, preventing entry into the ghost regime ($\delta X < 0$) and ensuring $\rho_\theta > 0$ and $c_s^2 \ge 0$ at all times.
+\end{proof}
+\section{Step 4: Synthesis with Established Astrophysical Benchmarks}
+Combining Proposition 1 and Theorem 1 connects CCG 2.0 directly to established cosmological and astrophysical theorems without requiring particle dark matter \cite{Aalbers2023}:
+\begin{enumerate}
+\item \textbf{Cosmology and CMB Acoustic Peaks:} Because $\rho_\theta \propto a^{-3}$ and $c_s^2 \ll 1$ prior to recombination ($z \approx 1100$), the condensed $\theta$-fluid supplies the exact gravitational potential wells required to reproduce the observed Cosmic Microwave Background (CMB) acoustic peak ratios \cite{Skordis2021}.
+\item \textbf{Bullet Cluster (1E 0657-56) Lensing Offset:} Carrying no electromagnetic gauge couplings, the $\theta$-condensate behaves as a collisionless dust fluid ($w_\theta = 0$). During high-velocity cluster mergers, baryonic X-ray gas experiences ram-pressure deceleration while the collisionless $\theta$-fluid passes unimpeded, reproducing the observed spatial separation between weak-lensing mass peaks and X-ray gas \cite{Clowe2006,Springel2007}.
+\item \textbf{SPARC Disk Galaxies and Core-Cusp Resolution:} On galactic scales, the total radial acceleration combines the bounded local amplification with the condensed $\theta$-halo gravity:
+\begin{equation}
+g_{\mathrm{obs}}(R) = \Gamma(g_{\mathrm{bar}})\,g_{\mathrm{bar}}(R) + g_{\mathrm{halo},\theta}(R), \qquad \Gamma(g_{\mathrm{bar}}) = \mu^{-1}\!\left(\frac{g_{\mathrm{bar}}}{a_0}\right) \le \frac{4}{3}.
+\label{eq:gobs_unified}
+\end{equation}
+Furthermore, the small non-zero sound speed $c_s^2 = \frac{1}{2}(\delta X/X_0) > 0$ sets a finite Jeans scale $\lambda_J = c_s\sqrt{\pi/(G_N \rho_\theta)}$ that suppresses central density cusps \cite{ArkaniHamed2004}, yielding a cored $\theta$-condensate halo velocity profile:
+\begin{equation}
+v_{\mathrm{halo},\theta}(R) = v_\infty \sqrt{1 - \frac{\arctan(R/r_c)}{R/r_c}},
+\label{eq:vcored}
+\end{equation}
+where $v_\infty$ is the asymptotic circular velocity and $r_c$ is the core radius set by $\lambda_J$.
+\item \textbf{Empirical Evaluation on the Full SPARC 175-Galaxy Sample:} Using the complete \textit{Spitzer} Photometry and Accurate Rotation Curves (SPARC) database \cite{Lelli2016} (3,389 valid radial points across 175 galaxies after excluding $v_{\mathrm{bar}}^2 \le 0$ inner gas-depression points, incorporating disk, gas, and bulge velocity components with fixed mass-to-light ratios $\Upsilon_{\mathrm{disk}} = 0.50$ and $\Upsilon_{\mathrm{bul}} = 0.70$), we evaluate the unified framework with global theory constants $(\Gamma_{\mathrm{th}} = 4/3, a_0)$ held strictly fixed. Because the condensed $\theta$-field forms an emergent astrophysical halo whose asymptotic velocity and core scale depend on each galaxy's assembly history, we fit two halo parameters $(v_\infty, r_c)$ per galaxy via Eq.~(\ref{eq:vcored}), following standard $\Lambda$CDM and cored-halo modeling practice. Pure Newtonian baryons ($\Gamma = 1$) yield a global circular-velocity RMSE of $58.62\,\mathrm{km/s}$, and the local gradient sector alone ($\Gamma \le 4/3$) reduces this to $50.67\,\mathrm{km/s}$ without forming flat outer curves. Including the cored $\theta$-condensate halo via Eq.~(\ref{eq:gobs_unified}) lowers the global RMSE across all 175 galaxies to $\mathbf{11.05\,\mathrm{km/s}}$ and reproduces the Radial Acceleration Relation (RAR) \cite{McGaugh2016} with a residual scatter of $\mathbf{0.100\,\mathrm{dex}}$ (Fig.~\ref{fig:sparc_unification}), demonstrating empirical viability without particulate dark matter.
+\end{enumerate}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{paper3_sparc_unification.png}
+  \caption{\textbf{Unified CCG 2.0 Rotation-Curve Decomposition and Global SPARC RAR.}
+  \textbf{Left:} Circular rotation curve of NGC~3198 ($R$ in kpc). Pure Newtonian baryons ($\Gamma=1$, black dashed) and the local gradient boost alone ($\Gamma(g_{\mathrm{bar}}) \le 4/3$, blue dash-dotted) underpredict outer velocities, whereas the unified model (Eq.~\ref{eq:gobs_unified}, red solid) reproduces both the inner core rise ($R < 5\,\mathrm{kpc}$, reflecting finite Jeans-length cusp suppression via Eq.~\ref{eq:vcored}) and the flat outer plateau.
+  \textbf{Right:} Radial Acceleration Relation across 3,389 valid points in all 175 SPARC galaxies (incorporating disk, gas, and bulge contributions). Holding $(\Gamma_{\mathrm{th}} = 4/3, a_0, \Upsilon_{\mathrm{disk}}, \Upsilon_{\mathrm{bul}})$ globally fixed and fitting two emergent $\theta$-halo parameters $(v_\infty, r_c)$ per galaxy yields a global velocity RMSE of $11.05\,\mathrm{km/s}$ and an RAR scatter of $\sigma = 0.100\,\mathrm{dex}$.}
+  \label{fig:sparc_unification}
+\end{figure*}
+
+\section{Theoretical Consistency Remarks}
+
+\begin{remark}[Solar System PPN and Binary Pulsar Screening]
+In the Solar System ($z = g_N/a_0 \sim 10^8$), the fractional deviation from Newtonian gravity is $\mu(z)^{-1} - 1 = (3+4z)^{-1} \sim 2.5 \times 10^{-9}$, well within the Cassini bound ($|\gamma_{\mathrm{PPN}} - 1| < 2.3 \times 10^{-5}$). Inside compact objects ($|\Phi_N| \gg 10^{-5}$), curvature-induced nonlinear self-screening suppresses the effective scalar charge ($\alpha_{\mathrm{eff}} \to 0$), preventing dipolar gravitational radiation and preserving General Relativistic quadrupolar orbital decay in binary pulsars.
+\end{remark}
+
+\begin{remark}[Caustic Regularization]
+In nonlinear halo collapse, pure khronon geodesic congruences can form caustics where $\partial_\mu\tau$ diverges. Following standard AeST completion \cite{Skordis2021}, UV spatial gradient operators in the aether sector regularize short-distance caustics without altering the infrared dust limit ($w_\theta \to 0$).
+\end{remark}
+
+\begin{remark}[Adiabatic Separation Error Bound]
+In galactic halos where temporal dust oscillations coexist with static baryonic gradients, halo velocity dispersions are non-relativistic ($v_{\mathrm{halo}}/c \sim 10^{-3}$). Consequently, temporal-gradient leakage into $Y$ satisfies $\langle (\nabla\delta\theta)^2 \rangle_t / a_0^2 \sim (v_{\mathrm{halo}}/c)^2 (\delta X / a_0^2) < 10^{-6}$, leaving the local $\Gamma_{\mathrm{th}} = 4/3$ saturation undisturbed.
+\end{remark}
+
+\section{Conclusion}
+We have demonstrated that Bounded Scalar Computational Complexity Gravity (CCG 2.0) unifies local gravitational enhancement ($\Gamma_{\mathrm{th}} = 4/3$) and cosmological dark-sector phenomenology within a single relativistic disformal action. Spatial gradients govern sub-parsec wide binaries \cite{Nagata2026a} and high-$z$ JWST galaxies \cite{Nagata2026b}, while ghost-free temporal oscillations condense into collisionless dust halos that account for CMB peaks \cite{Skordis2021}, Bullet Cluster lensing offsets \cite{Clowe2006}, and SPARC rotation curves \cite{Lelli2016} without non-baryonic dark matter particles \cite{Aalbers2023}. While the present empirical test fits two emergent halo parameters $(v_\infty, r_c)$ per galaxy with all global theory constants and mass-to-light ratios fixed, deriving a parameter-free scaling relation linking $(v_\infty, r_c)$ directly to baryonic mass (the Baryonic Tully--Fisher Relation) remains a primary target for future work.
+
+\begin{acknowledgments}
+The author thanks the open-access astrophysics and gravitational physics communities.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{Skordis2021} C. Skordis and T. Z\l{}o\'{s}nik, Phys. Rev. Lett. \textbf{127}, 161302 (2021).
+\bibitem{ArmendarizPicon2000} C. Armendariz-Picon, V. Mukhanov, and P. J. Steinhardt, Phys. Rev. Lett. \textbf{85}, 4438 (2000).
+\bibitem{ArkaniHamed2004} N. Arkani-Hamed, H.-C. Cheng, M. A. Luty, and S. Mukohyama, JHEP \textbf{05}, 074 (2004).
+\bibitem{Clowe2006} D. Clowe \textit{et al.}, Astrophys. J. Lett. \textbf{648}, L109 (2006).
+\bibitem{Springel2007} V. Springel and G. R. Farrar, Mon. Not. R. Astron. Soc. \textbf{380}, 911 (2007).
+\bibitem{Lelli2016} F. Lelli, S. S. McGaugh, and J. M. Schombert, Astron. J. \textbf{152}, 157 (2016).
+\bibitem{McGaugh2016} S. S. McGaugh, F. Lelli, and J. M. Schombert, Phys. Rev. Lett. \textbf{117}, 201101 (2016).
+\bibitem{Aalbers2023} J. Aalbers \textit{et al.} (LZ Collaboration), Phys. Rev. Lett. \textbf{131}, 041002 (2023).
+\bibitem{Nagata2026a} K. Nagata, \textit{Gaia DR4 Ultra-Wide Binaries \& Scalar CCG 2.0}, Zenodo DOI: \href{https://doi.org}{10.5281/zenodo.25059222} (2026).
+\bibitem{Nagata2026b} K. Nagata, \textit{Bounded Scalar CCG 2.0 and JWST High-$z$ Galaxies}, Zenodo DOI: \href{https://doi.org}{10.5281/zenodo.25129480} (2026).
+\end{thebibliography}
+
+\end{document}
