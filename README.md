@@ -95,7 +95,7 @@ If you use this code, data pipeline, or theoretical formulation in your research
   title   = {Unification of Bounded Local Gravitational Enhancement and Emergent Dust Halos from Computational Complexity Gravity},
   year    = {2026},
   doi     = {10.5281/zenodo.25293044},
-  url     = {https://doi.org}
+  url     = {https://doi.org/10.5281/zenodo.25293044}
 }
 ```
 
