@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or reproduce the results of Paper III, please cite it as below."
+title: "Unification of Bounded Local Gravitational Enhancement and Emergent Dust Halos from Computational Complexity Gravity (Paper III Verification Suite)"
+authors:
+  - family-names: "Nagata"
+    given-names: "Kazuhide"
+date-released: 2026-12-21
+version: "1.2.0"
+license: "MIT"

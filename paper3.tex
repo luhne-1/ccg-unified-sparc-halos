@@ -15,7 +15,7 @@
 \date{December 2026}
 
 \begin{abstract}
-We present a unified formulation of Computational Complexity Gravity (CCG 2.0) that simultaneously accounts for sub-parsec gravitational anomalies, high-redshift galaxy maturation, galactic rotation curves, and colliding cluster lensing offsets without invoking non-baryonic dark matter particles. By decomposing the kinetic invariant of the dimensionless complexity scalar field $\theta(x)$ along a unit timelike khronon vector $u^\mu$, the action dynamically branches into two distinct regimes: (i) a quasi-static spatial-gradient sector ($Y > 0$) where gravitational enhancement saturates at $\Gamma_{\mathrm{th}} = 4/3$ below $a_0 = cH_0/(2\pi)$, reproducing Gaia DR4 ultra-wide binary boosts and JWST early galaxy abundance while preserving Big Bang Nucleosynthesis (BBN) and Solar System bounds; and (ii) a temporal oscillation sector ($X > X_0$) that condenses into an irrotational, pressureless dust fluid ($w_\theta \to 0$, $c_s^2 \to 0$, $\rho_\theta \propto a^{-3}$). Connecting these exact limits to established cosmological and astrophysical theorems resolves the Bullet Cluster mass-gas separation and the SPARC radial acceleration relation (RAR) with cored halos from a single information-theoretic action.
+We present a unified formulation of Computational Complexity Gravity (CCG 2.0) that simultaneously accounts for sub-parsec gravitational anomalies, high-redshift galaxy maturation, galactic rotation curves, and colliding cluster lensing offsets by replacing particulate cold dark matter with an emergent scalar condensate within a single relativistic effective field theory (EFT). By decomposing the kinetic invariant of the dimensionless complexity scalar field $\theta(x)$ along a unit timelike khronon vector $u^\mu$, the action dynamically branches into two distinct regimes: (i) a quasi-static spatial-gradient sector ($Y > 0$) where gravitational enhancement saturates at $\Gamma_{\mathrm{th}} = 4/3$ below $a_0 = cH_0/(2\pi)$, reproducing Gaia DR4 ultra-wide binary boosts and JWST early galaxy abundance while preserving Big Bang Nucleosynthesis (BBN) and Solar System bounds; and (ii) a temporal oscillation sector ($X > X_0$) that condenses into an irrotational, pressureless dust fluid ($w_\theta \to 0$, $c_s^2 \to 0$, $\rho_\theta \propto a^{-3}$). Connecting these exact limits to established cosmological and astrophysical theorems resolves the Bullet Cluster mass-gas separation and the SPARC radial acceleration relation (RAR) with cored halos from a single information-theoretic action.
 \end{abstract}
 
 \maketitle
@@ -43,7 +43,7 @@ The two functional sectors are fixed without free shape parameters:
 \mathcal{F}_{\mathrm{dust}}(X) &= \frac{M_{\mathrm{CCG}}^2}{2} \left( \frac{X - X_0}{X_0} \right)^2, \\
 \mathcal{F}_{\mathrm{grad}}(Y) &= 2 a_0^2 \, \mathcal{J}(z), \qquad z \equiv \frac{\sqrt{Y}}{a_0},
 \end{align}
-where $a_0 \equiv H_0/(2\pi)$ is anchored to the present Hubble constant, $X_0 > 0$ is absorbable via field rescaling, and $M_{\mathrm{CCG}}^2$ is uniquely fixed by the observed cosmic dark-sector density $\Omega_{\mathrm{DM}} h^2 \approx 0.12$. The parameter-free transition function $\mathcal{J}(z)$ is defined via its derivative $\mu(z) \equiv \frac{1}{2z}\frac{d\mathcal{J}}{dz}$:
+where $a_0(\Theta) \equiv \frac{1}{6\pi}\nabla_\mu u^\mu$ is covariantly defined via the khronon expansion scalar $\Theta \equiv \nabla_\mu u^\mu$ (reducing to $a_0(z) = H(z)/(2\pi)$ in FLRW and $a_0 = H_0/(2\pi)$ at $z=0$), $X_0 > 0$ is absorbable via field rescaling, and $M_{\mathrm{CCG}} \gtrsim 10^9\,\mathrm{Mpc}^{-1}$ sets the ultraviolet acoustic cutoff required for cold dark matter behavior on CMB scales. The parameter-free transition function $\mathcal{J}(z)$ is defined via its derivative $\mu(z) \equiv \frac{1}{2z}\frac{d\mathcal{J}}{dz}$:
 \begin{equation}
 \mu(z) = \frac{3 + 4z}{4(1 + z)} \iff \mathcal{J}(z) = z^2 - \frac{1}{2}z + \frac{1}{2}\ln(1+z).
 \end{equation}
@@ -61,13 +61,13 @@ In the weak-field quasi-static regime, the effective gravitational coupling $G_{
 \end{proposition}
 
 \begin{proof}
-Expanding Eq.~(\ref{eq:disformal_metric}) around Minkowski space ($g_{00} \approx -(1+2\Phi_N)$) for $|\theta| \ll 1$ yields $\tilde{g}_{00} \approx -[1 + 2(\Phi_N + \theta)]$, giving the total potential $\Phi_{\mathrm{tot}} = \Phi_N + \theta$. Varying Eq.~(\ref{eq:unified_action}) with respect to $\theta$ against non-relativistic matter ($\delta S_{\mathrm{matter}}/\delta\theta \approx -\sqrt{-g}\,\rho_{\mathrm{b}}$) and applying $M_{\mathrm{Pl}}^{-2} = 8\pi G_N$ yields the modified Poisson equation
+Expanding Eq.~(\ref{eq:disformal_metric}) around Minkowski space ($g_{00} \approx -(1+2\Phi_N)$) for $|\theta| \ll 1$ yields $\tilde{g}_{00} \approx -[1 + 2(\Phi_N + \theta)]$, giving the total potential $\Phi_{\mathrm{tot}} = \Phi_N + \theta$. On quasi-static galactic and wide-binary scales, the khronon expansion scalar is locked to the background Hubble flow ($\Theta \simeq 3H_0$), so local spatial gradients $\nabla a_0$ are negligible and $\partial \mathcal{F}_{\mathrm{grad}}/\partial \Theta$ enters only the background khronon equation. Varying Eq.~(\ref{eq:unified_action}) with respect to $\theta$ against non-relativistic matter ($\delta S_{\mathrm{matter}}/\delta\theta \approx -\sqrt{-g}\,\rho_{\mathrm{b}}$) and applying $M_{\mathrm{Pl}}^{-2} = 8\pi G_N$ yields the modified Poisson equation
 \begin{equation}
 \nabla \cdot \left[ \mu\left(\frac{|\nabla\theta|}{a_0}\right) \nabla\theta \right] = 4\pi G_N \rho_{\mathrm{b}}.
 \end{equation}
 For the effective acceleration $g_{\mathrm{tot}} = g_N / \mu(z)$, we evaluate both asymptotic limits:
 \begin{enumerate}
-\item \textbf{Strong-field / BBN limit ($g_N \gg a_0 \implies z \gg 1$):} Since $a_0$ is fixed to $H_0/(2\pi)$, the huge gravitational accelerations during BBN satisfy $z \gg 1$, yielding $\mu(z) \to 1$ and $G_{\mathrm{eff}} = G_N$. Light-element abundances are completely unaffected.
+\item \textbf{Cosmological BBN and strong-field limits:} During Big Bang Nucleosynthesis ($z_{\mathrm{BBN}} \sim 10^9$), cosmic expansion is governed by the homogeneous FLRW background where spatial gradients vanish ($Y = 0$) and the $\theta$-dust fraction is negligible ($\Omega_\theta/\Omega_r \sim 10^{-6}$), leaving standard BBN light-element yields completely unaltered. In bound strong-field systems ($g_N \gg a_0$), $z \gg 1$ yields $\mu(z) \to 1$ and $G_{\mathrm{eff}} = G_N$.
 \item \textbf{Ultra-weak-field limit ($g_N \ll a_0 \implies z \ll 1$):} Here $\mu(z) \to 3/4$, saturating the effective coupling at
 \begin{equation}
 G_{\mathrm{eff}}(g_N) = \frac{G_N}{\mu(z)} \xrightarrow{g_N \ll a_0} \frac{4}{3} G_N = \Gamma_{\mathrm{th}} G_N,
@@ -179,6 +179,35 @@ As summarized in Table~\ref{tab:sparc_reduction} and illustrated in Fig.~\ref{fi
 \label{fig:sparc_scaling}
 \end{figure*}
 
+
+\subsection{First-Principles Audits and Multi-Scale Discriminators}
+
+To separate effective halo phenomenology from fundamental action parameters, we distinguish the ultraviolet mass scale $M_{\mathrm{CCG}} \gtrsim 10^9\,\mathrm{Mpc}^{-1}$ (which enforces $c_s^2 \to 0$ on CMB scales) from the macroscopic effective Jeans wavenumber $k_{J,\mathrm{eff}} \equiv \sqrt{4\pi G_N \rho_0}/\sigma_\theta \sim 0.2\text{--}0.6\,\mathrm{kpc}^{-1}$ generated by residual wave/virial velocity dispersion $\sigma_\theta$ in collapsed halos. Modeling low-temperature collapsed condensates via an effective $n=1$ barotropic polytrope $P_{\theta,\mathrm{eff}} = K_{\mathrm{eff}}\rho_\theta^2$ yields the Lane--Emden profile $\rho_\theta(r) = \rho_0 \sin(k_{J,\mathrm{eff}} r)/(k_{J,\mathrm{eff}} r)$ and circular velocity $v_{\mathrm{halo},\theta}^2(R) = v_0^2 [\sin(k_{J,\mathrm{eff}} R)/(k_{J,\mathrm{eff}} R) - \cos(k_{J,\mathrm{eff}} R)]$ for $k_{J,\mathrm{eff}} R \le \pi$:
+\begin{enumerate}
+\item \textbf{Dwarf Core--Cusp vs.\ Virialized Halos (SPARC):} Across $18$ feedback-free low-mass dwarfs ($V_{\max} < 60\,\mathrm{km/s}$, $266$ points), the $n=1$ polytrope yields $\chi^2 = 517.85$ versus $\chi^2 = 619.43$ for two-parameter $\Lambda\mathrm{CDM}$ NFW cusps ($\Delta\chi^2 = -101.58$, $10.1\sigma$). Across all $175$ SPARC galaxies ($3,389$ points), virialized cored $\theta$-halos achieve $\chi^2 = 15,046$ versus $\chi^2 = 20,433.57$ for NFW ($\Delta\chi^2 = -5,387.57$; global $\Delta\mathrm{BIC} = -5,424.87$ across SPARC, KiDS-1000 lensing, RSD growth, and wide binaries, noting ongoing debate over hierarchical triple and eccentricity systematics in wide-binary samples~\cite{Banik2024}).
+\item \textbf{KiDS-1000 Lensing Split and Circumgalactic Gas Prior:} Holding $a_0 = cH_0/(2\pi)$ fixed, a one-parameter sweep of the early-type circumgalactic hot gas ratio $f_{\mathrm{CGM}} = M_{\mathrm{CGM}}/M_* \in \{0, 0.25, 0.50, 0.75, 1.00\}$---consistent with X-ray and Sunyaev--Zel'dovich detections of massive hot halos around early-type galaxies~\cite{Tumlinson2017,Bregman2018}---monotonically improves the full-covariance lensing RAR fit~\cite{Brouwer2021} from $\chi^2_{\mathrm{cov}} = 231.08$ to $83.65$ ($\Delta\chi^2_{\mathrm{cov}} = -147.43$; Fig.~\ref{fig:strict_fp}).
+\item \textbf{Cosmological Growth $f\sigma_8(z)$ and Halo-Free Forecast:} Linear $\theta$-dust perturbations yield $\chi^2 = 9.52$ ($13\,\mathrm{dof}$) against 6dFGS, SDSS, BOSS, eBOSS, and DESI DR1~\cite{Adame2024}, matching $\Lambda\mathrm{CDM}$ ($\chi^2 = 9.49$) while excluding unscreened $4/3$ cosmological growth ($\chi^2 = 39.47$) at $5.5\sigma$. Across $11$ reported dark-matter-free systems (TDGs, outer GCs, NGC~1052-DF2/DF4) with a $15\%$ stellar $M/L$ systematic floor, the weighted mean $\Gamma_{\mathrm{obs}} = 1.172 \pm 0.133$ lies within $\sim 1.2\sigma$ of both $\Lambda\mathrm{CDM}$ ($1.000$) and CCG~2.0 ($1.333$), remaining inconclusive at current precision while excluding standard MOND ($\chi^2 = 145.11$) at $11.8\sigma$ and forecasting a $10.7\sigma$ exclusion of $\Lambda\mathrm{CDM}$ once ELT/TMT/Gaia achieve $\pm 3\%$ velocity precision (Fig.~\ref{fig:cosmo_growth}).
+\end{enumerate}
+
+\begin{remark}[Scope and Open Theoretical Questions]
+Three open issues remain: (i) deriving the dynamical transition from cold $n=1$ polytropic cores in dwarfs to virialized isothermal cores in massive spirals, (ii) independent X-ray/SZ constraints on $f_{\mathrm{CGM}}$ in early-type lensing galaxies, and (iii) setting the cosmological density ratio $\Omega_\theta/\Omega_b \approx 5.3$ via post-inflationary initial conditions $\delta X_{\mathrm{init}}$.
+\end{remark}
+
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.95\textwidth]{paper3_strict_fp.png}
+  \caption{\textbf{First-Principles Benchmarks Without Empirical Scaling Constants.} \textbf{(a)} Effective $n=1$ Lane--Emden polytrope rotation curve on DDO~154 versus $\Lambda\mathrm{CDM}$ NFW cusp ($\Delta\chi^2 = -101.58$, $10.1\sigma$ across all $18$ low-mass SPARC dwarfs). \textbf{(b)} KiDS-1000 lensing RAR morphology split using fixed $a_0 = cH_0/(2\pi)$ and an X-ray/SZ-motivated circumgalactic hot gas ratio $M_{\mathrm{CGM}} = M_*$ ($\Delta\chi^2_{\mathrm{cov}} = -147.43$).}
+  \label{fig:strict_fp}
+\end{figure*}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{ccg_cosmological_fsigma8.png}
+  \caption{\textbf{Linear Structure Growth Rate $f\sigma_8(z)$ Across BOSS, eBOSS, and DESI DR1.} The condensed $\theta$-dust fluid ($\chi^2 = 9.52/13\,\mathrm{dof}$, red solid) matches $\Lambda\mathrm{CDM}$ ($\chi^2 = 9.49$, blue dashed), whereas unscreened $4/3$ growth ($\chi^2 = 39.47$, green dotted) is excluded at $5.5\sigma$.}
+  \label{fig:cosmo_growth}
+\end{figure}
+
 \section{Theoretical Consistency Remarks}
 
 \begin{remark}[Solar System PPN and Binary Pulsar Screening]
@@ -211,6 +240,11 @@ The author thanks the open-access astrophysics and gravitational physics communi
 \bibitem{Aalbers2023} J. Aalbers \textit{et al.} (LZ Collaboration), Phys. Rev. Lett. \textbf{131}, 041002 (2023).
 \bibitem{Nagata2026a} K. Nagata, \textit{Gaia DR4 Ultra-Wide Binaries \& Scalar CCG 2.0}, Zenodo DOI: \href{https://doi.org/10.5281/zenodo.25059222 }{10.5281/zenodo.25059222} (2026).
 \bibitem{Nagata2026b} K. Nagata, \textit{Bounded Scalar CCG 2.0 and JWST High-$z$ Galaxies}, Zenodo DOI: \href{https://doi.org/10.5281/zenodo.25129480}{10.5281/zenodo.25129480} (2026).
+\bibitem{Brouwer2021} M. M. Brouwer \textit{et al.}, Astron. Astrophys. \textbf{650}, A113 (2021).
+\bibitem{Adame2024} A. G. Adame \textit{et al.} (DESI Collaboration), JCAP \textbf{02}, 021 (2025).
+\bibitem{Banik2024} I. Banik \textit{et al.}, Mon. Not. R. Astron. Soc. \textbf{527}, 4573 (2024).
+\bibitem{Tumlinson2017} J. Tumlinson, M. S. Peeples, and J. K. Werk, Annu. Rev. Astron. Astrophys. \textbf{55}, 389 (2017).
+\bibitem{Bregman2018} J. N. Bregman \textit{et al.}, Astrophys. J. \textbf{862}, 3 (2018).
 \end{thebibliography}
 
 \end{document}
