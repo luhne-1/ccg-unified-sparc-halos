@@ -67,7 +67,7 @@ To separate parameter-free predictions from empirical fits and resolve scale con
 * **Paper I (Sub-Parsec Scale):** K. Nagata, *Gaia DR4 Ultra-Wide Binaries & Scalar CCG 2.0 (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25240680](https://doi.org/10.5281/zenodo.25240680) (2026).
 * **Paper II (High-z Cosmology):** K. Nagata, *Bounded Scalar CCG 2.0 and JWST High-z Galaxies (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25129480](https://doi.org/10.5281/zenodo.25129480) (2026).
 * **Paper III (Galactic Scale — This Repo):** K. Nagata, *Unified Relativistic Scalar-Khronon Action & SPARC Halos (v1.2.0)*, Zenodo DOI: [10.5281/zenodo.25446297](https://doi.org/10.5281/zenodo.25446297) (2026).
-* **Paper IV (Statistical Mechanics):** K. Nagata, *Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25523350](https://doi.org/10.5281/zenodo.25523350) (2026).
+* **Paper IV (Statistical Mechanics):** K. Nagata, *Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity (v1.3.0)*, Zenodo DOI: [10.5281/zenodo.25523350](https://doi.org/10.5281/zenodo.25523350) (2026).
 * **Paper V (Full-Sky CMB):** K. Nagata, *Full-Sky Relativistic Boltzmann Verification of Bounded Scalar CCG 2.0 (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25436594](https://doi.org/10.5281/zenodo.25436594) (2026).
 
 ---
