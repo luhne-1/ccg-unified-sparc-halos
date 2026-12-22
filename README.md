@@ -64,11 +64,11 @@ To separate parameter-free predictions from empirical fits and resolve scale con
 
 ## Related Works in the CCG 2.0 Series
 
-* **Paper I (Sub-Parsec Scale):** K. Nagata, *Gaia DR4 Ultra-Wide Binaries & Scalar CCG 2.0 (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25240680](https://doi.org) (2026).
-* **Paper II (High-z Cosmology):** K. Nagata, *Bounded Scalar CCG 2.0 and JWST High-z Galaxies (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25129480](https://doi.org) (2026).
-* **Paper III (Galactic Scale — This Repo):** K. Nagata, *Unified Relativistic Scalar-Khronon Action & SPARC Halos (v1.2.0)*, Zenodo DOI: [10.5281/zenodo.25446297](https://doi.org) (2026).
-* **Paper IV (Statistical Mechanics):** K. Nagata, *Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25451469](https://doi.org) (2026).
-* **Paper V (Full-Sky CMB):** K. Nagata, *Full-Sky Relativistic Boltzmann Verification of Bounded Scalar CCG 2.0 (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25436594](https://doi.org) (2026).
+* **Paper I (Sub-Parsec Scale):** K. Nagata, *Gaia DR4 Ultra-Wide Binaries & Scalar CCG 2.0 (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25240680](https://doi.org/10.5281/zenodo.25240680) (2026).
+* **Paper II (High-z Cosmology):** K. Nagata, *Bounded Scalar CCG 2.0 and JWST High-z Galaxies (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25129480](https://doi.org/10.5281/zenodo.25129480) (2026).
+* **Paper III (Galactic Scale — This Repo):** K. Nagata, *Unified Relativistic Scalar-Khronon Action & SPARC Halos (v1.2.0)*, Zenodo DOI: [10.5281/zenodo.25446297](https://doi.org/10.5281/zenodo.25446297) (2026).
+* **Paper IV (Statistical Mechanics):** K. Nagata, *Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25523350](https://doi.org/10.5281/zenodo.25523350) (2026).
+* **Paper V (Full-Sky CMB):** K. Nagata, *Full-Sky Relativistic Boltzmann Verification of Bounded Scalar CCG 2.0 (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25436594](https://doi.org/10.5281/zenodo.25436594) (2026).
 
 ---
 
@@ -159,3 +159,6 @@ If you use this code, data pipeline, or theoretical formulation in your research
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+## AI Assistance & Transparency Disclosure
+
+This research series, including the theoretical formulations, LaTeX manuscripts, and Python/C verification pipelines, was developed through an iterative human–AI collaborative workflow using Large Language Models (LLMs). The human author conceived the core conceptual direction, guided the multi-scale verification strategy, and executed the data analysis pipelines, while AI tools assisted in mathematical derivation, CLASS Boltzmann code implementation, and manuscript drafting. All data, scripts, and reproduction pipelines are openly provided here for independent verification and exploration by the community.
