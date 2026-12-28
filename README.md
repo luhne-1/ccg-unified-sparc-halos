@@ -64,11 +64,11 @@ To separate parameter-free predictions from empirical fits and resolve scale con
 
 ## Related Works in the CCG 2.0 Series
 
-* **Paper I (Sub-Parsec Scale):** K. Nagata, *Gaia DR4 Ultra-Wide Binaries & Scalar CCG 2.0 (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25240680](https://doi.org/10.5281/zenodo.25240680) (2026).
-* **Paper II (High-z Cosmology):** K. Nagata, *Bounded Scalar CCG 2.0 and JWST High-z Galaxies (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25129480](https://doi.org/10.5281/zenodo.25129480) (2026).
-* **Paper III (Galactic Scale — This Repo):** K. Nagata, *Unified Relativistic Scalar-Khronon Action & SPARC Halos (v1.2.0)*, Zenodo DOI: [10.5281/zenodo.25446297](https://doi.org/10.5281/zenodo.25446297) (2026).
-* **Paper IV (Statistical Mechanics):** K. Nagata, *Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity (v1.4.1)*, Zenodo DOI: [10.5281/zenodo.25332628](https://doi.org/10.5281/zenodo.25332628) (2026).
-* **Paper V (Full-Sky CMB):** K. Nagata, *Full-Sky Relativistic Boltzmann Verification of Bounded Scalar CCG 2.0 (v1.1.0)*, Zenodo DOI: [10.5281/zenodo.25436594](https://doi.org/10.5281/zenodo.25436594) (2026).
+* **Paper I (Sub-Parsec Scale):** K. Nagata, *Testing Bounded Scalar Computational Complexity Gravity against Gaia DR4 Ultra-Wide Binaries*, Zenodo DOI: [10.5281/zenodo.25059221](https://doi.org/10.5281/zenodo.25059221) (2026).
+* **Paper II (High-z Cosmology):** K. Nagata, *Cosmological Evolution of the Bounded Holographic Threshold a₀(z) = cH(z)/(2π) in Scalar CCG 2.0*, Zenodo DOI: [10.5281/zenodo.25097900](https://doi.org/10.5281/zenodo.25097900) (2026).
+* **Paper III (Galactic Scale — This Repo):** K. Nagata, *Unification of Bounded Local Gravitational Enhancement and Emergent Dust Halos from Computational Complexity Gravity*, Zenodo DOI: [10.5281/zenodo.25293043](https://doi.org/10.5281/zenodo.25293043) (2026).
+* **Paper IV (Statistical Mechanics):** K. Nagata, *Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity*, Zenodo DOI: [10.5281/zenodo.25332628](https://doi.org/10.5281/zenodo.25332628) (2026).
+* **Paper V (Full-Sky CMB):** K. Nagata, *Full-Sky Relativistic Boltzmann Verification of Bounded Scalar CCG 2.0*, Zenodo DOI: [10.5281/zenodo.25412850](https://doi.org/10.5281/zenodo.25412850) (2026).
 
 ---
 
@@ -76,9 +76,9 @@ To separate parameter-free predictions from empirical fits and resolve scale con
 
 ```text
 .
-├── paper3.tex                          # LaTeX source of the 7-page manuscript (REVTeX 4-2, v1.2.0)
-├── paper3.pdf                          # Compiled 7-page manuscript PDF (v1.2.0)
-├── reproduce_all.sh                    # Master shell script executing all v1.2.0 benchmarks
+├── paper3.tex                          # LaTeX source of the 7-page manuscript (REVTeX 4-2, v1.2.1)
+├── paper3.pdf                          # Compiled 7-page manuscript PDF (v1.2.1)
+├── reproduce_all.sh                    # Master shell script executing all v1.2.1 benchmarks
 ├── verify_paper3_sparc.py              # Baseline SPARC 175-galaxy verification script (Model A)
 ├── verify_sparc_scaling.py             # Hierarchical parameter-reduction script (Models A–D)
 ├── verify_sparc_rbar_model_d3.py       # Zero-parameter R_bar scaling verification script (Model D3)
@@ -151,8 +151,8 @@ If you use this code, data pipeline, or theoretical formulation in your research
   author  = {Nagata, K.},
   title   = {Unification of Bounded Local Gravitational Enhancement and Emergent Dust Halos from Computational Complexity Gravity},
   year    = {2026},
-  doi     = {10.5281/zenodo.25446297},
-  note    = {Zenodo Preprint / Repository (v1.2.0)}
+  doi     = {10.5281/zenodo.25293043},
+  note    = {Zenodo Preprint / Repository (v1.2.1)}
 }
 ```
 
