@@ -62,13 +62,13 @@ To separate parameter-free predictions from empirical fits and resolve scale con
 
 ---
 
-## Related Works in the CCG 2.0 Series
+## The CCG 2.0 Pentalogy
 
-* **Paper I (Sub-Parsec Scale):** K. Nagata, *Testing Bounded Scalar Computational Complexity Gravity against Gaia DR4 Ultra-Wide Binaries*, Zenodo DOI: [10.5281/zenodo.25059221](https://doi.org/10.5281/zenodo.25059221) (2026).
-* **Paper II (High-z Cosmology):** K. Nagata, *Cosmological Evolution of the Bounded Holographic Threshold a₀(z) = cH(z)/(2π) in Scalar CCG 2.0*, Zenodo DOI: [10.5281/zenodo.25097900](https://doi.org/10.5281/zenodo.25097900) (2026).
-* **Paper III (Galactic Scale — This Repo):** K. Nagata, *Unification of Bounded Local Gravitational Enhancement and Emergent Dust Halos from Computational Complexity Gravity*, Zenodo DOI: [10.5281/zenodo.25293043](https://doi.org/10.5281/zenodo.25293043) (2026).
-* **Paper IV (Statistical Mechanics):** K. Nagata, *Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity*, Zenodo DOI: [10.5281/zenodo.25332628](https://doi.org/10.5281/zenodo.25332628) (2026).
-* **Paper V (Full-Sky CMB):** K. Nagata, *Full-Sky Relativistic Boltzmann Verification of Bounded Scalar CCG 2.0*, Zenodo DOI: [10.5281/zenodo.25412850](https://doi.org/10.5281/zenodo.25412850) (2026).
+* **Paper I (*Gaia* DR4 Wide Binaries):** https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg | Concept DOI: `10.5281/zenodo.25059221`
+* **Paper II (JWST High-$z$ Early Galaxies):** https://github.com/luhne-1/ccg-jwst-early-universe | Concept DOI: `10.5281/zenodo.25097900`
+* **Paper III (Unified SPARC Halos, KiDS-1000 & DESI DR1):** https://github.com/luhne-1/ccg-unified-sparc-halos | Concept DOI: `10.5281/zenodo.25293043`
+* **Paper IV (Statistical-Mechanical & Edge-Mode Origin — This Repo):** https://github.com/luhne-1/ccg-statistical-mechanics-universality | Concept DOI: `10.5281/zenodo.25332628`
+* **Paper V (Full-Sky CMB Boltzmann Verification in `CLASS`):** https://github.com/luhne-1/ccg2-cmb-boltzmann-paper5 | Concept DOI: `10.5281/zenodo.25412850`
 
 ---
 
